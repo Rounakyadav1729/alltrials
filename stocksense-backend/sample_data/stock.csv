@@ -1,0 +1,9 @@
+sku,current_stock,lead_time_days,owner_email
+A101,120,7,ramesh@example.com
+B202,4000,5,ramesh@example.com
+C303,220,6,sunita@example.com
+D404,90,10,sunita@example.com
+E505,900,7,ramesh@example.com
+F606,600,4,sunita@example.com
+G707,12000,5,ramesh@example.com
+H808,800,7,
